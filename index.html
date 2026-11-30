@@ -79,7 +79,7 @@ header{background:rgba(5,13,24,.92);border-bottom:1px solid #e2b24a55}
 .hero h1 em{color:var(--accent2)}
 .hero-img{border-radius:50%;box-shadow:0 0 0 4px #e2b24a66,0 20px 60px rgba(0,0,0,.6)}
 .stats div{padding:12px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(13,34,56,.6)}
-.sky{background:var(--bg);line-height:0;margin-top:-1px;position:relative}.sky img{display:block;width:100%;height:auto;max-height:320px;object-fit:cover;object-position:center 70%}.sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#050d18 0,rgba(5,13,24,.15) 30%,rgba(5,13,24,.1) 70%,#050d18 100%),linear-gradient(0deg,rgba(11,39,66,.35),rgba(11,39,66,.35));pointer-events:none;border-bottom:2px solid #e2b24a88}
+.sky{background:var(--bg);line-height:0;margin-top:-1px;position:relative}.sky{padding:0 0 6px}.sky .in{position:relative;width:min(1100px,92%);height:150px;margin:0 auto;border-radius:14px;overflow:hidden;border:2px solid #e2b24a88}.sky .in img{display:block;width:100%;height:100%;object-fit:cover;object-position:82% 92%}.sky .in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,13,24,.35),rgba(5,13,24,0) 35%,rgba(5,13,24,.25));pointer-events:none}@media(min-width:768px){.sky .in{height:260px}}@media(min-width:1200px){.sky .in{height:320px}}
 h2{border-inline-start:5px solid var(--accent);padding-inline-start:14px;line-height:1.4}
 .sub{padding-inline-start:19px}
 section{padding:70px 0}
@@ -103,6 +103,7 @@ footer{background:#040a12;border-top:1px solid #e2b24a55}
 .sp-box textarea:focus{outline:2px solid var(--accent)}
 .sp-act{display:flex;gap:10px;margin-top:14px}.sp-act .btn{border:0;cursor:pointer;font:700 1rem Cairo,Tahoma,sans-serif}.sp-act .btn.ghost{border:1px solid var(--accent)}
 @media(max-width:760px){.nav{gap:8px;padding:10px 0}.nav .btn{padding:8px 14px;font-size:.85rem;white-space:nowrap}.nav .btn svg{width:16px;height:16px}.logo{font-size:1.05rem;white-space:nowrap}.logo img{width:34px;height:34px}.radio{padding:8px 12px;font-size:.8rem;white-space:nowrap}h2{font-size:1.6rem}.hero h1{font-size:1.9rem}.hero-img{max-width:260px}}
+.hero-img{aspect-ratio:1/1;height:auto;object-fit:cover}@media(max-width:900px){.nav nav{display:none}}
 </style>
 </head>
 <body>
@@ -130,7 +131,7 @@ footer{background:#040a12;border-top:1px solid #e2b24a55}
   </div>
 </div>
 
-<div class="sky"><img src="img/skyline.webp" alt="أفق المدينة المنورة ليلاً مع المسجد النبوي والقبة الخضراء" width="1600" height="533" loading="lazy" decoding="async"></div>
+<div class="sky"><div class="in"><img src="img/skyline.webp" alt="أفق المدينة المنورة ليلاً مع المسجد النبوي والقبة الخضراء" width="1600" height="533" loading="lazy" decoding="async"></div></div>
 <section id="services">
   <div class="wrap">
     <h2>خدماتنا</h2>
