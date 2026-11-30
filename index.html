@@ -211,7 +211,10 @@ document.querySelectorAll('#services .card').forEach(function(c){c.setAttribute(
 document.getElementById('sp-c').addEventListener('click',close);
 sp.addEventListener('click',function(e){if(e.target===sp)close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
-document.getElementById('sp-s').addEventListener('click',function(){window.open('https://wa.me/966560388550?text='+encodeURIComponent(m.value),'_blank','noopener');close()});
+document.getElementById('sp-s').addEventListener('click',function(){var q=encodeURIComponent(m.value),web='https://wa.me/966560388550?text='+q,app='whatsapp://send?phone=966560388550&text='+q;
+if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){var left=false;function mark(){if(document.hidden)left=true}document.addEventListener('visibilitychange',mark);window.addEventListener('pagehide',function(){left=true});
+setTimeout(function(){document.removeEventListener('visibilitychange',mark);if(!left&&!document.hidden)window.location.href=web},1800);window.location.href=app;close()}
+else{window.open(web,'_blank','noopener');close()}});
 })();
 </script>
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
