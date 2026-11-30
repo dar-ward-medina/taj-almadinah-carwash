@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taj-almadinah.pages.dev/sitemap.xml
